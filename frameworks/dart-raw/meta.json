@@ -1,0 +1,18 @@
+{
+  "display_name": "dart-raw",
+  "language": "Dart",
+  "type": "production",
+  "engine": "dart:io",
+  "description": "Raw dart:io server with multi-isolate scaling and AOT compilation.",
+  "repo": "https://github.com/dart-lang/sdk",
+  "enabled": true,
+  "tests": [
+    "baseline",
+    "pipelined",
+    "limited-conn",
+    "json",
+    "json-comp",
+    "upload"
+  ],
+  "maintainers": []
+}

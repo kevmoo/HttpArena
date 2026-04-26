@@ -1,0 +1,11 @@
+name: dart_raw
+description: Raw dart:io benchmark for HttpArena.
+version: 1.0.0
+environment:
+  sdk: ^3.10.0
+
+dependencies:
+  # No external dependencies for raw performance
+
+dev_dependencies:
+  dart_flutter_team_lints: ^3.0.0
